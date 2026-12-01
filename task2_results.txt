@@ -1,0 +1,37 @@
+
+TASK 2: Decision Tree Client Classifier
+
+Dataset rows: 4521
+Train/test rows: 3616 / 905
+
+Decision Tree - Depth 4
+
+Confusion Matrix:
+[[800   1]
+ [104   0]]
+
+Precision: 0.000
+Recall: 0.000
+F1-score: 0.000
+ROC-AUC: 0.531
+
+Decision Tree - Depth 8
+
+Confusion Matrix:
+[[788  13]
+ [104   0]]
+
+Precision: 0.000
+Recall: 0.000
+F1-score: 0.000
+ROC-AUC: 0.561
+
+Comparison Table:
+
+Depth | F1-score | ROC-AUC
+4     | 0.000    | 0.531
+8     | 0.000    | 0.561
+
+Conclusion:
+Both depths have the same test F1-score of 0.000.
+Depth 8 has a higher ROC-AUC than Depth 4.
