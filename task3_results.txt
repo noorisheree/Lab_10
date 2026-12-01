@@ -1,0 +1,36 @@
+
+TASK 3: Compare Two Classifiers Fairly
+
+Dataset rows: 4521
+
+Data Split:
+Training rows: 2712
+Validation rows: 904
+Testing rows: 905
+
+Validation F1-scores:
+KNN (3): 0.149
+KNN (5): 0.092
+KNN (9): 0.052
+Decision Tree (3): 0.034
+Decision Tree (5): 0.067
+Decision Tree (8): 0.115
+
+Best Model Selected:
+Classifier: KNN
+Selected setting: 3
+Validation F1-score: 0.149
+
+Final Test Results:
+
+Confusion Matrix:
+[[779  22]
+ [ 91  13]]
+
+Precision: 0.371
+Recall: 0.125
+F1-score: 0.187
+ROC-AUC: 0.583
+
+Conclusion:
+The selected KNN model has 91 false negatives. These are customers who actually subscribed but were predicted as not subscribed. The recall is 0.125, meaning the model correctly identified 12.5% of actual subscribers.
